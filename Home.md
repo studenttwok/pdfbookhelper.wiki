@@ -1,7 +1,9 @@
 # What and Why?
-Do you struggle with printing attractive rulebooks, dealing with white spaces between pages, or managing bleeding boxes around pages? These issues often lack easy solutions. I addressed them by building my own tool in Python few years ago. Now I rewrite it in NodeJS and share with others.
+Do you struggle with printing attractive books(rulebooks) from not so print-friendly PDF, dealing with white spaces between pages, or managing bleeding boxes around pages? These issues often lack easy solutions. I addressed them by building my own tool in Python few years ago. Now I rewrite it in NodeJS and share with others.
 
 You can find the NPM page [https://www.npmjs.com/package/pdfbookhelper](https://www.npmjs.com/package/pdfbookhelper)
+
+
 
 # What You Need
 
