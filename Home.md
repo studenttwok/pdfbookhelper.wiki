@@ -1,4 +1,9 @@
 # What and Why?
+
+![White Space!](https://cf.geekdo-images.com/Gt1FzPn8nVwWYR0WvwxWCw__imagepagezoom/img/Pm1O38kAtB5bH4SFoC_aYAS2WKY=/fit-in/1200x900/filters:no_upscale():strip_icc()/pic7760170.jpg)
+
+![Fixed](https://cf.geekdo-images.com/LcJzKXltOIEAYPvQl0ZYyg__imagepagezoom/img/HzZ0vs3g6q5RmNeLcig8dIrpFC4=/fit-in/1200x900/filters:no_upscale():strip_icc()/pic7760085.jpg)
+
 Do you struggle with printing attractive books(rulebooks) from not so print-friendly PDF, dealing with white spaces between pages, or managing bleeding boxes around pages? These issues often lack easy solutions. I addressed them by building my own tool in Python few years ago. Now I rewrite it in NodeJS and share with others.
 
 You can find the NPM page [https://www.npmjs.com/package/pdfbookhelper](https://www.npmjs.com/package/pdfbookhelper)
